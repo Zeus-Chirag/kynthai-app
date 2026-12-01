@@ -1,5 +1,9 @@
 # Kynthai — AI-Powered Family Health for the United States
 
+> Kynthai is a privacy-first family health app (medication reminders, AI health tools, doctor consults, lab bookings) for households of up to 4 members. It is not a HIPAA-covered entity, does not diagnose or treat, and AI output is informational only. Operated by Kynthai LLC (Harrisonville, Missouri, US).
+
+Last updated: 2026-12-01
+
 Kynthai is a family-first AI health app built for US households. It combines medication adherence, drug-safety intelligence, doctor consults, and lab bookings — purpose-built for families where one person often manages health for 2–4 family members.
 
 ## What is Kynthai?
@@ -70,3 +74,10 @@ https://kynthai.app
 
 ## Support
 Email: hello@kynthai.app | AI incidents: ai-incidents@kynthai.app | Legal: legal@kynthai.app
+
+## Sources & References
+- CDC — Centers for Disease Control and Prevention: https://www.cdc.gov
+- FDA — Food and Drug Administration, Drugs: https://www.fda.gov/drugs
+- WHO — World Health Organization: https://www.who.int
+- NIH — National Institutes of Health: https://www.nih.gov
+- AHRQ — Agency for Healthcare Research and Quality: https://www.ahrq.gov

@@ -16,8 +16,14 @@ const KYNETHA_CONTACT = {
   email: 'privacy@kynthai.app',
 } as const;
 
-// Only list profiles that actually exist. Empty until social accounts are live.
-const SOCIAL_PROFILES = [] as const;
+// Verified identity surfaces for entity resolution (GEO).
+// These are the official Kynthai profiles that resolve to this entity.
+const SOCIAL_PROFILES = [
+  'https://www.linkedin.com/company/kynthai/',
+  'https://www.crunchbase.com/organization/kynthai',
+  'https://github.com/Kynthai',
+  'https://x.com/kynthai',
+] as const;
 
 const WEBAPP_SCHEMA = {
   '@context': 'https://schema.org',
