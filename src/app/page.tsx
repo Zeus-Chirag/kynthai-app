@@ -134,9 +134,9 @@ export default function RootPage({ children }: RootPageProps) {
           </p>
           <p>
             According to the CDC, medication non-adherence causes approximately 125,000 deaths
-            annually in the United States ({'<a'} href="https://www.cdc.gov" target="_blank" rel="noopener noreferrer">CDC</a>).
+            annually in the United States (<a href="https://www.cdc.gov" target="_blank" rel="noopener noreferrer">CDC</a>).
             Proper medication adherence can reduce hospitalizations and improve health outcomes
-            for patients with chronic conditions ({'<a'} href="https://www.who.int" target="_blank" rel="noopener noreferrer">WHO</a>).
+            for patients with chronic conditions (<a href="https://www.who.int" target="_blank" rel="noopener noreferrer">WHO</a>).
           </p>
         </section>
 
@@ -152,9 +152,9 @@ export default function RootPage({ children }: RootPageProps) {
           </p>
           <p>
             The FDA maintains a drug interaction database for prescription medications
-            ({'<a'} href="https://www.fda.gov/drugs" target="_blank" rel="noopener noreferrer">FDA</a>).
+            (<a href="https://www.fda.gov/drugs" target="_blank" rel="noopener noreferrer">FDA</a>).
             The NIH provides resources on drug interactions and dietary supplements
-            ({'<a'} href="https://www.nih.gov" target="_blank" rel="noopener noreferrer">NIH</a>).
+            (<a href="https://www.nih.gov" target="_blank" rel="noopener noreferrer">NIH</a>).
           </p>
         </section>
 
